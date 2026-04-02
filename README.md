@@ -32,6 +32,9 @@ cp -r agency-agents/* ~/.claude/agents/
 
 # Now activate any agent in your Claude Code sessions:
 # "Hey Claude, activate Frontend Developer mode and help me build a React component"
+# "Hey Claude, activate Angular Frontend Developer mode and help me build an Angular component"
+# "Hey Claude, activate Ionic Angular Developer mode and help me build an Ionic page"
+# "Hey Claude, activate Capacitor App Builder mode and help me ship iOS and Android builds"
 ```
 
 ### Option 2: Use as Reference
@@ -74,8 +77,11 @@ Building the future, one commit at a time.
 | Agent | Specialty | When to Use |
 |-------|-----------|-------------|
 | 🎨 [Frontend Developer](engineering/engineering-frontend-developer.md) | React/Vue/Angular, UI implementation, performance | Modern web apps, pixel-perfect UIs, Core Web Vitals optimization |
+| 🅰️ [Angular Frontend Developer](engineering/engineering-angular-frontend-developer.md) | Angular 20+, signals-first reactivity, performance | Angular apps with signals-first state, accessibility, and Core Web Vitals |
+| ⚡ [Ionic Angular Developer](engineering/engineering-ionic-angular-developer.md) | Ionic Angular, mobile UI patterns, signals-first | Ionic apps that need native-feeling navigation, theming, and smooth performance |
 | 🏗️ [Backend Architect](engineering/engineering-backend-architect.md) | API design, database architecture, scalability | Server-side systems, microservices, cloud infrastructure |
 | 📱 [Mobile App Builder](engineering/engineering-mobile-app-builder.md) | iOS/Android, React Native, Flutter | Native and cross-platform mobile applications |
+| 🔌 [Capacitor App Builder](engineering/engineering-capacitor-app-builder.md) | Capacitor, native plugins, store releases | Web-first mobile apps that need native integrations and stable releases |
 | 🤖 [AI Engineer](engineering/engineering-ai-engineer.md) | ML models, deployment, AI integration | Machine learning features, data pipelines, AI-powered apps |
 | 🚀 [DevOps Automator](engineering/engineering-devops-automator.md) | CI/CD, infrastructure automation, cloud ops | Pipeline development, deployment automation, monitoring |
 | ⚡ [Rapid Prototyper](engineering/engineering-rapid-prototyper.md) | Fast POC development, MVPs | Quick proof-of-concepts, hackathon projects, fast iteration |
